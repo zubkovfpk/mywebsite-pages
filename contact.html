@@ -46,13 +46,19 @@
   <a class="contact-link" href="https://t.me/SergeyAZubkov" target="_blank" rel="noopener"><span class="contact-label">Telegram</span><span class="contact-value">@SergeyAZubkov</span></a>
   <a class="contact-link" href="https://www.linkedin.com/in/sergey-a-zubkov" target="_blank" rel="noopener"><span class="contact-label">LinkedIn</span><span class="contact-value">sergey-a-zubkov</span></a></div>
   <p class="contact-note reveal">Отвечает Сергей лично. Данные из переписки не передаются третьим лицам и не используются для рассылок.</p></div>
- <form class="form reveal" action="mailto:zubkovfpk@gmail.com" method="post" enctype="text/plain">
+ <form class="form reveal" action="https://formsubmit.co/zubkovfpk@gmail.com" method="post">
+  <input type="hidden" name="_subject" value="Заявка с сайта korbureau.com">
+  <input type="hidden" name="_template" value="table">
+  <input type="hidden" name="_captcha" value="false">
+  <input type="hidden" name="_next" value="https://korbureau.com/contact.html?sent=1">
+  <input type="text" name="_honey" class="form-honey" tabindex="-1" autocomplete="off" aria-hidden="true">
+  <p class="form-status" role="status" hidden>Заявка отправлена – Сергей ответит лично.</p>
   <label>Имя<input name="name" required></label>
   <label>Компания и роль<input name="company"></label>
   <label>Отрасль<select name="industry"><option>Добыча</option><option>Морская логистика и страхование</option><option>Город и инфраструктура</option><option>Строительство</option><option>Сельское хозяйство</option><option>Медтехника</option><option>Другое</option></select></label>
   <label>Что хотите обсудить<textarea name="message"></textarea></label>
   <button class="btn btn-primary" type="submit">Отправить</button>
-  <p class="contact-note">Прототип: форма открывает почтовый клиент. В продакшене – отправка на сервер.</p>
+  <p class="contact-note">Форма отправляет письмо на почту бюро.</p>
  </form></div></section>
 </main>
 <footer class="site-footer">

@@ -206,3 +206,10 @@ document.querySelectorAll('a[hreflang]').forEach(function (a) {
     g.insertBefore(cards[pick], g.firstChild); // CSS shows the first card only
   });
 })();
+
+// Contact form: show status after FormSubmit redirect (?sent=1)
+(function () {
+  if (new URLSearchParams(location.search).get('sent') !== '1') return;
+  var s = document.querySelector('.form-status');
+  if (s) { s.hidden = false; s.scrollIntoView({ behavior: 'smooth', block: 'center' }); }
+})();
