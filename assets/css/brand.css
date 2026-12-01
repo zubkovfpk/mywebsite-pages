@@ -385,7 +385,9 @@ body { line-height: 1.55; }
 .form button[type="submit"]:disabled { opacity: .45; cursor: not-allowed; }
 .form button[type="submit"]:disabled:hover { background: var(--accent); border-color: var(--accent); }
 /* Legal pages */
-.legal { max-width: 80ch; }
+.legal { max-width: none; }
+.section > .container:has(> .legal) { padding-inline: 42px; }
+@media (max-width: 480px) { .section > .container:has(> .legal) { padding-inline: 32px; } }
 .legal h2 { font: 600 1.2rem/1.3 var(--sans); margin: 1.6em 0 .5em; color: var(--ink); }
 .legal .legal-meta { font: 400 12px/1.4 var(--gost); text-transform: uppercase; letter-spacing: .08em; color: var(--ink-soft); }
 .legal-table-wrap { overflow-x: auto; margin: 0 0 1em; }
