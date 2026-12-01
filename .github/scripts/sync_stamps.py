@@ -15,6 +15,8 @@ SKIP = {"brandbook.html", "logo-preview.html"}
 ORG = {"Организация": "КОР – Бюро промышленного ИИ", "Organisation": "KOR – Industrial AI Bureau"}
 REV_LABELS = ("Изменение", "Revision")
 DATE_LABELS = ("Дата", "Date")
+# New pages that git --follow mistakes for copies of an older page: first issue date set explicitly.
+FIRST_ISSUE = {"privacy.html": "01.12.2026", "consent.html": "01.12.2026", "en/privacy.html": "01.12.2026"}
 
 table = re.compile(r'<table class="(?:rev-table[^"]*|matrix)"><thead><tr><th[^>]*>(?:Изм\.|Rev\.)</th>.*?</thead>\s*<tbody>\s*<tr><td>([^<]+)</td><td>[^<]*</td><td>([^<]+)</td>', re.S)
 cell = re.compile(r'(<span class="stamp-l">([^<]+)</span><span class="stamp-v"[^>]*>)([^<]*)(</span>)')
@@ -41,7 +43,7 @@ for path in sorted(ROOT.rglob("*.html")):
     if m:
         rev, date = m.group(1).strip(), m.group(2).strip()
     else:
-        rev, date = "1.0", first_published(rel)
+        rev, date = "1.0", FIRST_ISSUE.get(rel) or first_published(rel)
     want = dict(ORG)
     for k in REV_LABELS:
         want[k] = rev

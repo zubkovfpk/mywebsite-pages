@@ -196,3 +196,13 @@ document.querySelectorAll('a[hreflang]').forEach(function (a) {
     g.insertBefore(cards[pick], g.firstChild); // CSS shows the first card only
   });
 })();
+
+// Forms: submit becomes active only after the consent box is ticked
+(function () {
+  document.querySelectorAll("form").forEach(function (f) {
+    var c = f.querySelector("input[name=consent]"), b = f.querySelector("button[type=submit]");
+    if (!c || !b) return;
+    var sync = function () { b.disabled = !c.checked; };
+    c.addEventListener("change", sync); sync();
+  });
+})();
