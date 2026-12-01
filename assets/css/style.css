@@ -312,7 +312,7 @@ a { color: inherit; }
   font-size: clamp(2rem, 4.6vw, 3.55rem);
   line-height: 1.14;
   letter-spacing: -0.01em;
-  max-width: 21em;
+  max-width: none;
   margin-bottom: 28px;
 }
 
@@ -423,14 +423,14 @@ a { color: inherit; }
   font-size: clamp(1.65rem, 3vw, 2.35rem);
   line-height: 1.2;
   letter-spacing: -0.005em;
-  max-width: 22em;
+  max-width: none;
   margin-bottom: 20px;
 }
 
 .section-lead {
   font-size: 1.06rem;
   color: var(--ink-soft);
-  max-width: 42em;
+  max-width: none;
   line-height: 1.7;
   margin-bottom: 48px;
 }
@@ -1128,7 +1128,7 @@ html[lang="en"] .photo.gen::after { content: "AI-processed image"; }
 
 .cta-band { background: var(--ink); color: var(--paper); padding: 64px 0; }
 .cta-band .section-title { color: var(--paper); }
-.cta-band p { color: #CFC8BA; max-width: 60ch; margin-bottom: 28px; }
+.cta-band p { color: #CFC8BA; max-width: none; margin-bottom: 28px; }
 .cta-band .btn-primary { background: var(--paper); color: var(--ink); border-color: var(--paper); }
 .cta-band .btn-ghost { color: var(--paper); border-color: #6B665C; }
 
