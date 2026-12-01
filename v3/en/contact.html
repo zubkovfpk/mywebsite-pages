@@ -45,14 +45,16 @@
   <a class="contact-link" href="mailto:zubkovfpk@gmail.com"><span class="contact-label">Email</span><span class="contact-value">zubkovfpk@gmail.com</span></a>
   <a class="contact-link" href="https://t.me/SergeyAZubkov" target="_blank" rel="noopener"><span class="contact-label">Telegram</span><span class="contact-value">@SergeyAZubkov</span></a>
   <a class="contact-link" href="https://www.linkedin.com/in/sergey-a-zubkov" target="_blank" rel="noopener"><span class="contact-label">LinkedIn</span><span class="contact-value">sergey-a-zubkov</span></a></div>
-  <p class="contact-note reveal">Sergey replies personally. Correspondence is not shared with third parties or used for mailings.</p></div>
+  <p class="contact-note reveal">Sergey replies personally. Your data is used only to answer your enquiry and never for mailings.</p></div>
  <form class="form reveal" action="mailto:zubkovfpk@gmail.com" method="post" enctype="text/plain">
-  <label>Name<input name="name" required></label>
-  <label>Company and role<input name="company"></label>
+  <label>Name<input name="name" required autocomplete="name"></label>
+  <label>Company and role<input name="company" autocomplete="organization"></label>
+  <label>Email or phone<input name="contact" required autocomplete="email"></label>
   <label>Industry<select name="industry"><option>Mining and hydrocarbons</option><option>Urban infrastructure</option><option>Construction and development</option><option>Maritime logistics and insurance</option><option>Agriculture</option><option>MedTech and healthcare</option><option>Other</option></select></label>
   <label>What would you like to discuss<textarea name="message"></textarea></label>
+  <label class="check"><input type="checkbox" name="consent" required><span>I agree to the processing of my personal data as described in the <a href="../../en/privacy.html">Privacy policy</a></span></label>
   <button class="btn btn-primary" type="submit">Send</button>
-  <p class="contact-note">Prototype: the form opens your email client. In production it will submit to a server.</p>
+  <p class="contact-note">The form opens your email client and sends a message to the bureau.</p>
  </form></div></section>
 </main>
 <footer class="site-footer">
@@ -69,7 +71,7 @@
     <div class="footer-inner">
       <p>© 2025 KOR – Industrial AI Bureau · Sergey Zubkov</p>
       <nav class="footer-nav" aria-label="Sitemap"><a href="method.html">Method</a><a href="council.html">Council 7+1</a><a href="cases.html">Cases</a><a href="industries.html">Industries</a><a href="formats.html">Formats</a><a href="bureau.html">Bureau</a><a href="insights.html">Insights</a><a href="contact.html">Contact</a><a href="../contact.html" hreflang="ru">RU</a></nav>
-      <p class="footer-note">Nothing on this site constitutes a public offer.</p>
+      <p class="footer-note">Nothing on this site constitutes a public offer. <a href="../../en/privacy.html">Privacy policy</a></p>
     </div>
   </div>
 </footer>
