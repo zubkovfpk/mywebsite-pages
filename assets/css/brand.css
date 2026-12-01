@@ -17,7 +17,7 @@ body { line-height: 1.55; }
 .hero .container::after, .page-hero .container::after { right: 0; bottom: 0; }
 .hero-title, .page-hero .hero-title { font-size: clamp(32px, 3.2vw, 46px); font-weight: 700; line-height: 1.12; letter-spacing: -.01em; }
 .section-title { font-size: clamp(28px, 2.4vw, 34px); font-weight: 700; line-height: 1.15; }
-.hero-sub, .page-hero .hero-sub { max-width: 68ch; margin-top: 16px; }
+.hero-sub, .page-hero .hero-sub { max-width: none; margin-top: 16px; }
 .hero .hero-copy > .hero-sub { max-width: none; }
 .hero-cta { margin-top: 24px; gap: 12px; }
 .prose { max-width: 72ch; }

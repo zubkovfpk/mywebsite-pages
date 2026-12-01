@@ -317,7 +317,7 @@ a { color: inherit; }
   font-size: clamp(1.02rem, 1.4vw, 1.17rem);
   line-height: 1.7;
   color: var(--ink-soft);
-  max-width: 40em;
+  max-width: none;
   margin-bottom: 36px;
 }
 
