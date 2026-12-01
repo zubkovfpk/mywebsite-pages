@@ -239,7 +239,7 @@ body { line-height: 1.55; }
 .home-economics strong { display:block; color:var(--ink); font:400 clamp(28px,3vw,40px)/1.12 var(--gost); letter-spacing:.02em; }
 .home-economics strong small { font:400 16px/1.1 var(--gost); letter-spacing:normal; }
 .home-economics strong small:last-child { display:block; margin-top:2px; }
-.home-economics strong .metric-qualifier { font:400 16px/1.2 var(--sans); letter-spacing:normal; }
+.home-economics strong .metric-qualifier { font:400 16px/1.1 var(--gost); letter-spacing:normal; }
 .home-economics span { display:block; margin-top:3px; color:var(--ink-soft); font:400 14px/1.4 var(--sans); letter-spacing:normal; text-transform:none; overflow-wrap:break-word; }
 @media (max-width:359px) {
   .home-economics strong small:last-child { font-size:14px; }
