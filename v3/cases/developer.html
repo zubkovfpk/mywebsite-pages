@@ -1,77 +1,77 @@
 <!DOCTYPE html>
-<html lang="ru">
+<html lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>LLM в 3 подзадачах из 8 – и это правильно – кейс КОР – Бюро промышленного ИИ</title>
-  <meta name="description" content="Портфель инициатив девелопера топ-3 Москвы: где ИИ оправдан, а где достаточно обычных правил.">
+  <title>LLM in 3 of 8 subtasks – and that is the right call – KOR – Industrial AI Bureau case</title>
+  <meta name="description" content="An initiatives portfolio for a Moscow top-3 developer: where AI is justified and where plain rules suffice.">
   <link rel="canonical" href="https://korbureau.com/v3/cases/developer.html">
-  <meta property="og:title" content="LLM в 3 подзадачах из 8 – и это правильно – кейс КОР – Бюро промышленного ИИ">
-  <meta property="og:description" content="Портфель инициатив девелопера топ-3 Москвы: где ИИ оправдан, а где достаточно обычных правил.">
+  <meta property="og:title" content="LLM in 3 of 8 subtasks – and that is the right call – KOR – Industrial AI Bureau case">
+  <meta property="og:description" content="An initiatives portfolio for a Moscow top-3 developer: where AI is justified and where plain rules suffice.">
   <meta property="og:type" content="website">
   <meta property="og:image" content="https://korbureau.com/v3/assets/img/team.jpg">
-  <link rel="alternate" hreflang="ru" href="https://korbureau.com/v3/cases/developer.html">
-  <link rel="alternate" hreflang="en" href="https://korbureau.com/v3/en/cases/developer.html">
+  <link rel="alternate" hreflang="ru" href="https://korbureau.ru/v3/cases/developer.html">
+  <link rel="alternate" hreflang="en" href="https://korbureau.com/v3/cases/developer.html">
   <link rel="icon" type="image/svg+xml" href="../assets/brand/kor-favicon.svg">
   <link rel="apple-touch-icon" href="../assets/brand/png/kor-apple-touch-180.png">
-  <script>(function(){try{var ua=navigator.userAgent;if(/bot|crawl|spider|slurp|lighthouse|preview/i.test(ua))return;var want=localStorage.getItem('site-lang');if(!want){var l=(navigator.languages||[navigator.language||'']).join(',').toLowerCase(),tz='';try{tz=Intl.DateTimeFormat().resolvedOptions().timeZone||''}catch(e){}want=(/(^|,)(ru|be)(-|,|$)/.test(l)||/^(Europe\/(Moscow|Kaliningrad|Samara|Volgograd|Kirov|Astrakhan|Saratov|Ulyanovsk|Minsk)|Asia\/(Yekaterinburg|Omsk|Novosibirsk|Barnaul|Tomsk|Novokuznetsk|Krasnoyarsk|Irkutsk|Chita|Yakutsk|Khandyga|Vladivostok|Ust-Nera|Magadan|Sakhalin|Srednekolymsk|Kamchatka|Anadyr))$/.test(tz))?'ru':'en';}if(want!=='ru')location.replace('../en/cases/developer.html'+location.search+location.hash);}catch(e){}})();</script>
+  <script>(function(){try{var u=new URL(location.href),l=u.searchParams.get('lang');if(["en","ru"].indexOf(l)<0)return;try{localStorage.setItem('site-lang',l)}catch(e){}u.searchParams.delete('lang');history.replaceState(history.state,'',u.pathname+u.search+u.hash);}catch(e){}})();</script>
   <link rel="stylesheet" href="../assets/css/style.css">
   <script type="application/ld+json">
-  {"@context":"https://schema.org","@type":"ProfessionalService","name":"КОР – Бюро промышленного ИИ","url":"https://korbureau.com/v3/",
-   "description":"Диагностика процессов и решение, где ИИ оправдан, выгоден и безопасен, а где необходима обычная автоматизация.",
-   "founder":{"@type":"Person","name":"Сергей Андреевич Зубков","jobTitle":"Основатель, главный конструктор","sameAs":["https://www.linkedin.com/in/sergey-a-zubkov"]},
+  {"@context":"https://schema.org","@type":"ProfessionalService","name":"KOR – Industrial AI Bureau","url":"https://korbureau.com/v3/",
+   "description":"Process diagnostics that decide where AI is justified, profitable and safe, and where conventional automation is enough.",
+   "founder":{"@type":"Person","name":"Sergey A. Zubkov","jobTitle":"Founder, chief designer","sameAs":["https://www.linkedin.com/in/sergey-a-zubkov"]},
    "areaServed":"RU","knowsAbout":["AI strategy","Process diagnostics","MLOps","Maritime logistics","Mining","MedTech"]}
   </script>
 </head>
 <body>
 <header class="site-header" id="top">
   <div class="container header-inner">
-    <a class="wordmark" href="../index.html" aria-label="КОР – Бюро промышленного ИИ – на главную">
-      <img class="brand-full" src="../assets/brand/kor-lockup-c2-ru-color.svg" width="180" height="63" alt="КОР – Бюро промышленного ИИ"><img class="brand-compact" src="../assets/brand/kor-name-mark-ru-color.svg" width="112" height="28" alt="КОР – Бюро промышленного ИИ">
+    <a class="wordmark" href="../index.html" aria-label="KOR – Industrial AI Bureau – home">
+      <img class="brand-full" src="../assets/brand/kor-lockup-c2-en-color.svg" width="180" height="61" alt="KOR – Industrial AI Bureau"><img class="brand-compact" src="../assets/brand/kor-name-mark-en-color.svg" width="112" height="27" alt="KOR – Industrial AI Bureau">
     </a>
-    <nav class="site-nav" id="site-nav" aria-label="Основная навигация">
-      <a href="../method.html">Метод</a><a href="../council.html">Council 7+1</a><a href="../cases.html" aria-current="page">Кейсы</a><a href="../industries.html">Отрасли</a><a href="../formats.html">Форматы</a><a href="../bureau.html">Бюро</a><a href="../insights.html">Заметки</a>
-      <a class="nav-lang" href="../en/cases/developer.html" hreflang="en">EN</a>
-      <a class="nav-cta" href="../contact.html">Разговор на 45 минут</a>
+    <nav class="site-nav" id="site-nav" aria-label="Main navigation">
+      <a href="../method.html">Method</a><a href="../council.html">Council 7+1</a><a href="../cases.html" aria-current="page">Cases</a><a href="../industries.html">Industries</a><a href="../formats.html">Formats</a><a href="../bureau.html">Bureau</a><a href="../insights.html">Insights</a>
+      <a class="nav-lang" href="https://korbureau.ru/v3/cases/developer.html" hreflang="ru">RU</a>
+      <a class="nav-cta" href="../contact.html">45-minute call</a>
     </nav>
-    <button class="nav-toggle" id="nav-toggle" aria-expanded="false" aria-controls="site-nav" aria-label="Меню"><span></span><span></span></button>
+    <button class="nav-toggle" id="nav-toggle" aria-expanded="false" aria-controls="site-nav" aria-label="Menu"><span></span><span></span></button>
   </div>
 </header>
 <main>
-<section class="page-hero"><div class="container"><p class="crumbs"><a href="../index.html">Главная</a> / <a href="../cases.html">Кейсы</a></p><p class="doc-code">КОР.КЕЙС.05</p>
-  <div class="case-banner"><figure class="photo gen photo-wide"><img src="../assets/img/construction.jpg" alt="Девелопмент · топ-3 Москвы" loading="lazy" decoding="async"></figure><div class="case-banner-copy"><p class="case-tag">Девелопмент · топ-3 Москвы</p><h1 class="case-title">[ LLM в 3 подзадачах из 8 ]</h1></div></div>
-  <dl class="case-passport"><div><dt>Контур ИИ</dt><dd>Извлечение полей из первички; Спорные расхождения</dd></div><div><dt>Детерминированный код</dt><dd>Сверка с ERP; Спорные расхождения</dd></div><div><dt>Допуск и приёмка</dt><dd>Статусы по процессам и акт приёмки не опубликованы. Вердикт не заменяет допуск к пилоту или эксплуатации.</dd></div></dl><dl class="case-marks"><dt>Отметки</dt><dd><b>Конфиденциальность</b>Детали под NDA</dd></dl><p class="hero-sub reveal">Портфель инициатив девелопера топ-3 Москвы: где ИИ оправдан, а где достаточно обычных правил.</p><dl class="facts reveal"><div><dt>Функции</dt><dd>Стратегия и портфель решений ИИ · Диагностика и бизнес-кейс</dd></div><div><dt>Дорожная карта</dt><dd>15 мероприятий по жизненному циклу объекта</dd></div><div><dt>Метрика</dt><dd>точность LLM >95 %</dd></div><div><dt>Эффект</dt><dd>высвобождено 14+ млн. руб./год ручного труда – экономия на рутинных операциях</dd></div></dl></div></section>
+<section class="page-hero"><div class="container"><p class="crumbs"><a href="../index.html">Home</a> / <a href="../cases.html">Cases</a></p><p class="doc-code">KOR.CASE.05</p>
+  <div class="case-banner"><figure class="photo gen photo-wide"><img src="../assets/img/construction.jpg" alt="Real estate development · Moscow top-3" loading="lazy" decoding="async"></figure><div class="case-banner-copy"><p class="case-tag">Real estate development · Moscow top-3</p><h1 class="case-title">[ LLM in 3 of 8 subtasks ]</h1></div></div>
+  <dl class="case-passport"><div><dt>AI scope</dt><dd>Extracting fields from primary documents; Disputed discrepancies</dd></div><div><dt>Deterministic code</dt><dd>Reconciliation with ERP; Disputed discrepancies</dd></div><div><dt>Clearance and acceptance</dt><dd>Process clearance statuses and acceptance records are not published. A verdict is not pilot or production clearance.</dd></div></dl><dl class="case-marks"><dt>Marks</dt><dd><b>Confidentiality</b>Details under NDA</dd></dl><p class="hero-sub reveal">An initiatives portfolio for a Moscow top-3 developer: where AI is justified and where plain rules suffice.</p><dl class="facts reveal"><div><dt>Functions</dt><dd>AI strategy and portfolio · Diagnostics and business case</dd></div><div><dt>Roadmap</dt><dd>15 measures across the asset life cycle</dd></div><div><dt>Metric</dt><dd>LLM accuracy >95 %</dd></div><div><dt>Effect</dt><dd>RUB 14M+/yr of manual work freed up – savings on routine operations</dd></div></dl></div></section>
 <section class="section"><div class="container case-body">
-  <div class="case-points reveal"><div class="case-point"><h2 class="case-pt"><i>1</i>Задача</h2><p>Требуется разобрать портфель инициатив по жизненному циклу объекта, не тратя бюджет на то, что решается обычной автоматизацией.</p></div><div class="case-point"><h2 class="case-pt"><i>2</i>Результат</h2><p>Гибридный агент Excel → 1С:ERP: LLM только там, где даёт измеримый прирост точности; остальное – детерминированная логика и человек в контуре.</p></div></div>
-  <div class="case-verdicts reveal"><h2 class="case-pt"><i>3</i>Вердикты по процессам</h2><div class="case-legend"><span class="chip chip-green"><i aria-hidden="true"></i>ИИ</span><span class="chip chip-amber"><i aria-hidden="true"></i>Гибрид</span><span class="chip chip-red"><i aria-hidden="true"></i>Без ИИ</span></div><table class="matrix case-matrix"><colgroup><col class="c-proc"><col class="c-dec"><col class="c-why"></colgroup><thead><tr><th>Процесс</th><th>Решение</th><th>Обоснование</th></tr></thead><tbody><tr><td>Извлечение полей из первички</td><td data-label="Решение"><span class="chip chip-green"><i aria-hidden="true"></i>ИИ</span></td><td>Неструктурированные документы</td></tr><tr><td>Сверка с ERP</td><td data-label="Решение"><span class="chip chip-red"><i aria-hidden="true"></i>Без ИИ</span></td><td>Детерминированные правила</td></tr><tr><td>Спорные расхождения</td><td data-label="Решение"><span class="chip chip-amber"><i aria-hidden="true"></i>Гибрид</span></td><td>Решает человек</td></tr></tbody></table></div>
+  <div class="case-points reveal"><div class="case-point"><h2 class="case-pt"><i>1</i>Task</h2><p>The portfolio of initiatives across the project life cycle required sorting – without spending budget on what conventional automation solves.</p></div><div class="case-point"><h2 class="case-pt"><i>2</i>Result</h2><p>A hybrid Excel → 1C:ERP agent: LLM only where it delivers measurable accuracy gains; the rest is deterministic logic and a human in the loop.</p></div></div>
+  <div class="case-verdicts reveal"><h2 class="case-pt"><i>3</i>Verdicts by process</h2><div class="case-legend"><span class="chip chip-green"><i aria-hidden="true"></i>AI</span><span class="chip chip-amber"><i aria-hidden="true"></i>Hybrid</span><span class="chip chip-red"><i aria-hidden="true"></i>No AI</span></div><table class="matrix case-matrix"><colgroup><col class="c-proc"><col class="c-dec"><col class="c-why"></colgroup><thead><tr><th>Process</th><th>Verdict</th><th>Rationale</th></tr></thead><tbody><tr><td>Extracting fields from primary documents</td><td data-label="Verdict"><span class="chip chip-green"><i aria-hidden="true"></i>AI</span></td><td>Unstructured documents</td></tr><tr><td>Reconciliation with ERP</td><td data-label="Verdict"><span class="chip chip-red"><i aria-hidden="true"></i>No AI</span></td><td>Deterministic rules</td></tr><tr><td>Disputed discrepancies</td><td data-label="Verdict"><span class="chip chip-amber"><i aria-hidden="true"></i>Hybrid</span></td><td>A person decides</td></tr></tbody></table></div>
 </div></section>
-<section class="section section-muted home-cards next-case"><div class="container"><p class="eyebrow">Следующий кейс</p><div class="card-grid card-grid-2"><a class="card reveal" href="../cases/egip.html"><figure class="photo gen "><img src="../assets/img/city.jpg" alt="ЕГИП г. Москвы · градполитика" loading="lazy" decoding="async"></figure>
-  <p class="card-tags"><span class="tg">ЕГИП Москвы</span>&nbsp;· <span class="tg">градполитика</span><span class="card-mark"><b>Признание</b>Лучшая работа III Международного GIS-Forum</span></p><h3>37 систем · 60+ ведомств</h3><p>Единое геоинформационное пространство Москвы: от разрозненных ведомственных данных к управляемой системе.</p><span class="more">Разбор кейса →</span></a></div></div></section>
+<section class="section section-muted home-cards next-case"><div class="container"><p class="eyebrow">Next case</p><div class="card-grid card-grid-2"><a class="card reveal" href="../cases/egip.html"><figure class="photo gen "><img src="../assets/img/city.jpg" alt="Moscow unified geo-information space · urban policy" loading="lazy" decoding="async"></figure>
+  <p class="card-tags"><span class="tg">Moscow UGIS</span>&nbsp;· <span class="tg">urban policy</span><span class="card-mark"><b>Recognition</b>Best work at the 3rd International GIS-Forum</span></p><h3>37 systems · 60+ agencies</h3><p>Moscow unified geo-information space: from fragmented agency data to a manageable system.</p><span class="more">Read the case →</span></a></div></div></section>
 <section class="cta-band"><div class="container">
-  <h2 class="section-title">Начнём с разговора – не с бюджета</h2>
-  <p>45 минут: ваш контекст и вопросы. На выходе – понимание, какой объём диагностики вам действительно необходим.</p>
-  <div class="hero-cta"><a class="btn btn-primary" href="../contact.html">Разговор на 45 минут</a>
-  <a class="btn btn-ghost" href="../formats.html">Форматы и цены</a></div></div></section>
+  <h2 class="section-title">Start with a conversation, not a budget</h2>
+  <p>45 minutes on your context and questions. You leave knowing how much diagnostics you actually need.</p>
+  <div class="hero-cta"><a class="btn btn-primary" href="../contact.html">45-minute call</a>
+  <a class="btn btn-ghost" href="../formats.html">Formats and pricing</a></div></div></section>
 </main>
 <footer class="site-footer">
   <div class="container">
-    <div class="stamp" aria-label="Основная надпись">
-      <div class="stamp-cell"><span class="stamp-l">Организация</span><span class="stamp-v">КОР – Бюро промышленного ИИ</span></div>
-      <div class="stamp-cell"><span class="stamp-l">Документ</span><span class="stamp-v">КОР.КЕЙС.05</span></div>
-      <div class="stamp-cell"><span class="stamp-l">Основатель</span><span class="stamp-v">С. А. Зубков</span></div>
-      <div class="stamp-cell"><span class="stamp-l">Изменение</span><span class="stamp-v">1.0</span></div>
-      <div class="stamp-cell"><span class="stamp-l">Дата</span><span class="stamp-v">07.11.2026</span></div>
-      <div class="stamp-cell"><span class="stamp-l">Лист</span><span class="stamp-v">1 / 1</span></div>
+    <div class="stamp" aria-label="Title block">
+      <div class="stamp-cell"><span class="stamp-l">Organisation</span><span class="stamp-v">KOR – Industrial AI Bureau</span></div>
+      <div class="stamp-cell"><span class="stamp-l">Document</span><span class="stamp-v">KOR.CASE.05</span></div>
+      <div class="stamp-cell"><span class="stamp-l">Founder</span><span class="stamp-v">Sergey A. Zubkov</span></div>
+      <div class="stamp-cell"><span class="stamp-l">Revision</span><span class="stamp-v">1.0</span></div>
+      <div class="stamp-cell"><span class="stamp-l">Date</span><span class="stamp-v">07.11.2026</span></div>
+      <div class="stamp-cell"><span class="stamp-l">Sheet</span><span class="stamp-v">1 / 1</span></div>
     </div>
-    <img class="footer-brand" src="../assets/brand/kor-lockup-r1-ru-color.svg" alt="КОР – Бюро промышленного ИИ" width="240" height="51" loading="lazy">
+    <img class="footer-brand" src="../assets/brand/kor-lockup-r1-en-color.svg" alt="KOR – Industrial AI Bureau" width="240" height="51" loading="lazy">
     <div class="footer-inner">
-      <p>© 2025 КОР – Бюро промышленного ИИ · <span class="nowrap">Сергей Зубков</span></p>
-      <nav class="footer-nav" aria-label="Карта сайта"><a href="../method.html">Метод</a><a href="../council.html">Council 7+1</a><a href="../cases.html">Кейсы</a><a href="../industries.html">Отрасли</a><a href="../formats.html">Форматы</a><a href="../bureau.html">Бюро</a><a href="../insights.html">Заметки</a><a href="../contact.html">Контакт</a><a href="../en/cases/developer.html" hreflang="en">EN</a></nav>
-      <p class="footer-note">Информация на сайте не является публичной офертой<span class="footer-sep"> · </span><a href="../../privacy.html">Политика обработки персональных данных</a></p>
+      <p>© 2025 KOR – Industrial AI Bureau · Sergey Zubkov</p>
+      <nav class="footer-nav" aria-label="Sitemap"><a href="../method.html">Method</a><a href="../council.html">Council 7+1</a><a href="../cases.html">Cases</a><a href="../industries.html">Industries</a><a href="../formats.html">Formats</a><a href="../bureau.html">Bureau</a><a href="../insights.html">Insights</a><a href="../contact.html">Contact</a><a href="https://korbureau.ru/v3/cases/developer.html" hreflang="ru">RU</a></nav>
+      <p class="footer-note">Nothing on this site constitutes a public offer<span class="footer-sep"> · </span><a href="../../privacy.html">Privacy policy</a></p>
     </div>
   </div>
 </footer>
-<a class="to-top" href="#top" aria-label="Наверх">↑</a>
+<a class="to-top" href="#top" aria-label="Back to top">↑</a>
 <script src="../assets/js/main.js"></script>
 </body>
 </html>

@@ -177,7 +177,14 @@
 
 document.querySelectorAll('a[hreflang]').forEach(function (a) {
   a.addEventListener('click', function () {
-    try { localStorage.setItem('site-lang', a.getAttribute('hreflang')); } catch (e) {}
+    var lang = a.getAttribute('hreflang');
+    try { localStorage.setItem('site-lang', lang); } catch (e) {}
+    // RU – korbureau.ru, EN – korbureau.com: localStorage is per domain, so the choice travels as ?lang=
+    // (the target page stores it and removes the parameter from the address)
+    try {
+      var u = new URL(a.href);
+      if (/^https?:$/.test(u.protocol) && u.host !== location.host) { u.searchParams.set('lang', lang); a.href = u.href; }
+    } catch (e) {}
   });
 });
 
@@ -221,5 +228,14 @@ document.querySelectorAll('a[hreflang]').forEach(function (a) {
     if (!c || !b) return;
     var sync = function () { b.disabled = !c.checked; };
     c.addEventListener("change", sync); sync();
+  });
+})();
+
+// EN form (FormSubmit): come back to the page the form was sent from – same scheme and host –
+// the _next value in the HTML stays as a fallback
+(function () {
+  if (!/^https?:$/.test(location.protocol)) return;
+  document.querySelectorAll('form input[name=_next]').forEach(function (n) {
+    n.form.addEventListener('submit', function () { n.value = location.origin + location.pathname + '?sent=1'; });
   });
 })();
