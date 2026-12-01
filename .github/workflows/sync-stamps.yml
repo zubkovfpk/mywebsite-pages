@@ -22,6 +22,8 @@ jobs:
           fetch-depth: 0
       - name: Update title blocks (revision from the page table, first issue 1.0)
         run: python3 .github/scripts/sync_stamps.py
+      - name: Non-breaking spaces before dashes and after ИНН, №, ст. and similar
+        run: python3 .github/scripts/check_nbsp.py --fix
       - name: Commit if anything changed
         run: |
           if git diff --quiet; then echo "Title blocks already match the brand book"; exit 0; fi

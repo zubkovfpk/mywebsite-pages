@@ -4,7 +4,7 @@
 «Изменение» / «Revision» is the revision of the document itself, not of the brand book:
   * page with a revision table (technique 4) – the top row of that table: its number and date;
   * page without one – first issue: «1.0» and the date the page was first published in this repo.
-«Организация» / «Organisation» – the brand name with the MS Word dash.
+«Организация» / «Organisation» – the brand name with the MS Word dash (non-breaking space before it).
 Page-specific cells (document code, sheet, founder) are left alone.
 Run: python3 .github/scripts/sync_stamps.py [--check]
 """
@@ -12,7 +12,7 @@ import pathlib, re, subprocess, sys
 
 ROOT = pathlib.Path(__file__).resolve().parents[2]
 SKIP = {"brandbook.html", "logo-preview.html"}
-ORG = {"Организация": "КОР – Бюро промышленного ИИ", "Organisation": "KOR – Industrial AI Bureau"}
+ORG = {"Организация": "КОР\u00a0– Бюро промышленного ИИ", "Organisation": "KOR\u00a0– Industrial AI Bureau"}
 REV_LABELS = ("Изменение", "Revision")
 DATE_LABELS = ("Дата", "Date")
 # New pages that git --follow mistakes for copies of an older page: first issue date set explicitly.
