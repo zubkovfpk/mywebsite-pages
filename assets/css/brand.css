@@ -364,7 +364,7 @@ body { line-height: 1.55; }
 
 /* Footer 2026-12-01: legal line shares the bottom row with the copyright; menu aligns with the logo base. */
 .site-footer .footer-nav { grid-row: 2; align-self: end; }
-.site-footer .container::after { content: ""; grid-column: 1 / -1; grid-row: 3; border-top: 1px solid var(--line); margin-top: 10px; }
+.site-footer .container::after { content: ""; grid-column: 1 / -1; grid-row: 3; border-top: 1px solid var(--line); margin-top: 10px; pointer-events: none; }
 .site-footer .footer-inner > p:first-child, .site-footer .footer-note { grid-row: 3; align-self: start; display: block; margin: 0; padding-top: 20px; min-height: 0; max-width: none; font-size: 13px; line-height: 1.5; color: var(--ink-soft); }
 .site-footer .footer-note { grid-column: 2; justify-self: end; text-align: right; }
 .site-footer .footer-note a { color: inherit; }
