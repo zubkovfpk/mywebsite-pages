@@ -1292,3 +1292,5 @@ a.ind-case:hover { text-decoration: underline; }
 .nda-tag, .award-chip, .award-tag, .award-cap, .draft-note,
 .report-kicker, .r-num, .r-note, .level-sub, .factor-lead,
 .radar-legend, .footer-note, .hero-meta, .site-nav .nav-lang, .footer-nav a[hreflang] { font-family: var(--gost); }
+.contact-static, .contact-static:hover .contact-value { cursor: default; color: inherit; }
+.contact-static .contact-value { user-select: all; }
