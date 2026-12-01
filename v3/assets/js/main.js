@@ -167,7 +167,14 @@
 
 document.querySelectorAll('a[hreflang]').forEach(function (a) {
   a.addEventListener('click', function () {
-    try { localStorage.setItem('site-lang', a.getAttribute('hreflang')); } catch (e) {}
+    var lang = a.getAttribute('hreflang');
+    try { localStorage.setItem('site-lang', lang); } catch (e) {}
+    // RU – korbureau.ru, EN – korbureau.com: localStorage is per domain, so the choice travels as ?lang=
+    // (the target page stores it and removes the parameter from the address)
+    try {
+      var u = new URL(a.href);
+      if (/^https?:$/.test(u.protocol) && u.host !== location.host) { u.searchParams.set('lang', lang); a.href = u.href; }
+    } catch (e) {}
   });
 });
 
