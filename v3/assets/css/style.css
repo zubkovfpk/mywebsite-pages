@@ -313,7 +313,7 @@ a { color: inherit; }
   font-size: clamp(2rem, 4.6vw, 3.55rem);
   line-height: 1.14;
   letter-spacing: -0.01em;
-  max-width: 21em;
+  max-width: none;
   margin-bottom: 28px;
 }
 
@@ -424,14 +424,14 @@ a { color: inherit; }
   font-size: clamp(1.65rem, 3vw, 2.35rem);
   line-height: 1.2;
   letter-spacing: -0.005em;
-  max-width: 22em;
+  max-width: none;
   margin-bottom: 20px;
 }
 
 .section-lead {
   font-size: 1.06rem;
   color: var(--ink-soft);
-  max-width: 42em;
+  max-width: none;
   line-height: 1.7;
   margin-bottom: 48px;
 }
@@ -1126,7 +1126,7 @@ html[lang="en"] .photo.gen::after { content: "AI-processed image"; }
 
 .cta-band { background: var(--ink); color: var(--paper); padding: 64px 0; }
 .cta-band .section-title { color: var(--paper); }
-.cta-band p { color: #CFC8BA; max-width: 60ch; margin-bottom: 28px; }
+.cta-band p { color: #CFC8BA; max-width: none; margin-bottom: 28px; }
 .cta-band .btn-primary { background: var(--paper); color: var(--ink); border-color: var(--paper); }
 .cta-band .btn-ghost { color: var(--paper); border-color: #6B665C; }
 
@@ -1450,7 +1450,7 @@ body { line-height: 1.55; }
 .case-points { display: grid; grid-template-columns: 1fr 1fr; border: 1px solid var(--line); background: var(--paper); }
 .case-point { padding: 24px; border-left: 1px solid var(--line); min-width: 0; }
 .case-point:first-child { border-left: 0; }
-.case-point p { margin: 0 0 1em; color: var(--ink-soft); max-width: 68ch; }
+.case-point p { margin: 0 0 1em; color: var(--ink-soft); max-width: none; }
 .case-point > :last-child { margin-bottom: 0; }
 .case-pt { display: flex; gap: 12px; margin: 0 0 16px; font-family: var(--gost); font-weight: 400; font-size: 12px; letter-spacing: .1em; text-transform: uppercase; color: var(--ink-faint); line-height: 1.4; }
 .case-pt i { font-style: normal; color: var(--accent); }
@@ -1650,3 +1650,5 @@ body { line-height: 1.55; }
 .nowrap { white-space: nowrap; }
 .form-honey { position: absolute; left: -9999px; width: 1px; height: 1px; opacity: 0; }
 .form-status { margin: 0 0 16px; padding: 10px 14px; border: 1px solid var(--accent, #0F5A46); color: var(--accent, #0F5A46); font-size: 14.5px; }
+.contact-static, .contact-static:hover .contact-value { cursor: default; color: inherit; }
+.contact-static .contact-value { user-select: all; }

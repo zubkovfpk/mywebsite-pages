@@ -199,7 +199,7 @@ body { line-height: 1.55; }
 .case-points { display: grid; grid-template-columns: 1fr 1fr; border: 1px solid var(--line); background: var(--paper); }
 .case-point { padding: 24px; border-left: 1px solid var(--line); min-width: 0; }
 .case-point:first-child { border-left: 0; }
-.case-point p { margin: 0 0 1em; color: var(--ink-soft); max-width: 68ch; }
+.case-point p { margin: 0 0 1em; color: var(--ink-soft); max-width: none; }
 .case-point > :last-child { margin-bottom: 0; }
 .case-pt { display: flex; gap: 12px; margin: 0 0 16px; font-family: var(--gost); font-weight: 400; font-size: 12px; letter-spacing: .1em; text-transform: uppercase; color: var(--ink-faint); line-height: 1.4; }
 .case-pt i { font-style: normal; color: var(--accent); }

@@ -26,6 +26,8 @@ jobs:
         run: python3 .github/scripts/check_nbsp.py --fix
       - name: Lead text under the page title uses the full heading width
         run: python3 .github/scripts/check_hero_lead.py
+      - name: Email addresses are plain text (no mailto)
+        run: python3 .github/scripts/check_mailto.py
       - name: Commit if anything changed
         run: |
           if git diff --quiet; then echo "Title blocks already match the brand book"; exit 0; fi
