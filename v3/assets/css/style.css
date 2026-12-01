@@ -1648,3 +1648,5 @@ body { line-height: 1.55; }
 .form button[type="submit"]:disabled:hover { background: var(--accent); border-color: var(--accent); }
 .contact-req { margin-top: 12px; font-size: 13px; line-height: 1.5; color: var(--ink-soft); }
 .nowrap { white-space: nowrap; }
+.form-honey { position: absolute; left: -9999px; width: 1px; height: 1px; opacity: 0; }
+.form-status { margin: 0 0 16px; padding: 10px 14px; border: 1px solid var(--accent, #0F5A46); color: var(--accent, #0F5A46); font-size: 14.5px; }

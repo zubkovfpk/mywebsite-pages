@@ -206,3 +206,10 @@ document.querySelectorAll('a[hreflang]').forEach(function (a) {
     c.addEventListener("change", sync); sync();
   });
 })();
+
+// Contact form: show status after the handler redirect (?sent=1)
+(function () {
+  if (new URLSearchParams(location.search).get('sent') !== '1') return;
+  var s = document.querySelector('.form-status');
+  if (s) { s.hidden = false; s.scrollIntoView({ behavior: 'smooth', block: 'center' }); }
+})();
