@@ -84,6 +84,14 @@ a { color: inherit; }
   .reveal { opacity: 1; transform: none; transition: none; }
 }
 
+/* Offer of the other-domain version on the home page (lang_offer in _build/lang_detect.py) */
+.lang-offer { background: var(--paper-deep); border-bottom: 1px solid var(--line); font-size: .875rem; line-height: 1.4; }
+.lang-offer[hidden] { display: none; }
+.lang-offer-inner { display: flex; align-items: center; justify-content: space-between; gap: 12px; min-height: 40px; }
+.lang-offer a { color: var(--accent); text-underline-offset: 3px; }
+.lang-offer-close { flex: none; width: 36px; height: 36px; margin-right: -8px; border: 0; background: none; color: var(--ink-soft); font: inherit; font-size: 1.25rem; line-height: 1; cursor: pointer; }
+.lang-offer-close:hover, .lang-offer-close:focus-visible { color: var(--ink); }
+
 /* ============================================================
    Header
    ============================================================ */
