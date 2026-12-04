@@ -1,0 +1,98 @@
+<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>КОР · Сравнение гарнитур · DEV</title><style>
+:root{--paper:#FAF7F2;--deep:#F1ECE2;--ink:#1C1B18;--soft:#4F4B43;--muted:#615C53;--line:#DFD8C9;--acc:#0F5A46;--g:'GOST B',Arial,sans-serif}
+@font-face{font-family:'GOST B';src:url('assets/fonts/gost-type-b.ttf') format('truetype')}
+@font-face{font-family:'Golos';src:url('assets/fonts/candidates/GolosText-Regular.woff') format('woff');font-weight:400;font-display:swap}
+@font-face{font-family:'Golos';src:url('assets/fonts/candidates/GolosText-Medium.woff') format('woff');font-weight:500;font-display:swap}
+@font-face{font-family:'Golos';src:url('assets/fonts/candidates/GolosText-Bold.woff') format('woff');font-weight:700;font-display:swap}
+@font-face{font-family:'Onest';src:url('assets/fonts/candidates/Onest-Regular.woff') format('woff');font-weight:400;font-display:swap}
+@font-face{font-family:'Onest';src:url('assets/fonts/candidates/Onest-Medium.woff') format('woff');font-weight:500;font-display:swap}
+@font-face{font-family:'Onest';src:url('assets/fonts/candidates/Onest-Bold.woff') format('woff');font-weight:700;font-display:swap}
+@font-face{font-family:'Plex';src:url('assets/fonts/candidates/IBMPlexSans-Regular.woff') format('woff');font-weight:400;font-display:swap}
+@font-face{font-family:'Plex';src:url('assets/fonts/candidates/IBMPlexSans-Medium.woff') format('woff');font-weight:500;font-display:swap}
+@font-face{font-family:'Plex';src:url('assets/fonts/candidates/IBMPlexSans-Bold.woff') format('woff');font-weight:700;font-display:swap}
+
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font-family:Arial,sans-serif}
+.wrap{max-width:1180px;margin:0 auto;padding:48px 32px 80px}
+.top{font-family:var(--g);text-transform:uppercase;letter-spacing:.12em;font-size:13px;color:var(--muted)}
+h1{font-size:40px;margin:12px 0 8px}
+.intro{color:var(--soft);font-size:17px;line-height:1.55;margin:0 0 24px}
+.cmp{width:100%;min-width:640px;border-collapse:collapse;font-size:14px;margin:0 0 40px;background:#fff}
+.cmp th,.cmp td{border:1px solid var(--line);padding:10px 12px;text-align:left;vertical-align:top}
+.cmp th{background:var(--deep);font-family:var(--g);text-transform:uppercase;letter-spacing:.08em;font-size:12px;color:var(--soft);font-weight:400}
+.spec{border-top:1px solid var(--line);padding:32px 0}
+.head{display:flex;justify-content:space-between;align-items:baseline;gap:24px;flex-wrap:wrap}
+.head h2{font-size:26px;margin:0;font-weight:700}.meta{margin:0;color:var(--muted);font-size:14px}
+.card{background:#fff;border:1px solid var(--line);padding:32px;margin-top:16px}
+.tech{text-transform:uppercase;letter-spacing:.12em;font-size:12px;color:var(--muted);margin:0 0 18px}
+.card h3{font-size:38px;line-height:1.15;font-weight:700;margin:0 0 10px}
+.lead{color:var(--acc);font-weight:500;font-size:20px;margin:0 0 16px}
+.body{font-size:17px;line-height:1.55;color:var(--soft);margin:0 0 24px}
+.nums{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;border-top:1px solid var(--line);padding-top:16px;margin-bottom:24px}
+.nums b{display:block;font-size:40px;color:var(--acc);font-weight:700;font-variant-numeric:tabular-nums}.nums span{font-size:14px;color:var(--soft)}
+.card table{width:100%;border-collapse:collapse;font-size:15px;font-variant-numeric:tabular-nums}
+.card th{text-align:left;font-weight:500;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);border-bottom:1px solid var(--line);padding:8px}
+.card td{border-bottom:1px solid var(--line);padding:10px 8px}.r{text-align:right}
+.note{color:var(--soft);font-size:15px;line-height:1.5;margin:12px 0 0}
+@media(max-width:700px){.wrap{padding:28px 16px}.card{padding:20px}.card h3{font-size:28px}.nums{grid-template-columns:1fr}.nums b{font-size:32px}.cmp{font-size:13px}}
+</style></head><body><div class="wrap">
+<p class="top">КОР.ББ.01 · Открытый вопрос 3 · DEV</p>
+<h1>Фирменная гарнитура: три кандидата</h1>
+<p class="intro">Один и тот же фрагмент презентации набран каждой гарнитурой – служебная строка, заголовок, формула метода, текст, цифры и таблица. Все три кандидата распространяются по открытой лицензии и встраиваются в PDF, PPTX и DOCX, поэтому на чужом компьютере презентация выглядит так же, как на вашем.</p>
+<div style="overflow-x:auto"><table class="cmp"><tr><th>Гарнитура</th><th>Лицензия</th><th>Сайт</th><th>PDF</th><th>PPTX, DOCX</th><th>Начертания</th></tr>
+<tr><td>Сейчас: ГОСТ тип Б + Arial</td><td>Не подтверждена (в файле нет сведений об авторе и лицензии)</td><td>Да</td><td>Встраивается технически</td><td>Нет – подменяется Arial, если шрифт не установлен</td><td>Одно</td></tr>
+<tr><td>Golos Text</td><td>SIL OFL 1.1 – свободно, включая коммерческое использование и встраивание</td><td>Да</td><td>Да</td><td>Да – встраивание в файл PowerPoint/Word разрешено (статические TTF)</td><td>400–900</td></tr>
+<tr><td>Onest</td><td>SIL OFL 1.1</td><td>Да</td><td>Да</td><td>Да</td><td>100–900</td></tr>
+<tr><td>IBM Plex Sans</td><td>SIL OFL 1.1</td><td>Да</td><td>Да</td><td>Да</td><td>100–700, есть Mono и Serif той же семьи</td></tr></table></div>
+
+<section class="spec" style="--f:Arial, sans-serif">
+  <div class="head"><h2>Сейчас: ГОСТ тип Б + Arial</h2><p class="meta">служебные строки – ГОСТ, текст – Arial</p></div>
+  <div class="card" style="font-family:Arial, sans-serif">
+    <p class="tech" style="font-family:'GOST B'">КОР-26-084 · Совет директоров · 24.11.2026</p>
+    <h3>Где ИИ окупится на буровой платформе – и где нет</h3>
+    <p class="lead">Контекст. Оценка. Решение.</p>
+    <p class="body">Изучили договор, регламенты и образцы документов по девяти процессам. Для проектирования необходимы шаблоны, реальные комплекты и правила проверки. Допуск к пилоту – не допуск к промышленной эксплуатации.</p>
+    <div class="nums"><div><b>17,8</b><span>млн. руб. за сезон</span></div><div><b>в 6,3</b><span>раза дешевле поддержка</span></div><div><b>+14,5 %</b><span>скорости во льдах</span></div></div>
+    <table><tr><th>Вариант</th><th>Стоимость за 3 года</th><th>Срок</th></tr><tr><td>Гибрид с категориями данных</td><td class="r">13–21 млн. руб.</td><td>Дни – 5 мес.</td></tr><tr><td>ИНН 503108777881 · № 1355615</td><td class="r">0123456789</td><td>4–7 мес.</td></tr></table>
+  </div>
+  <p class="note">Так выглядит сайт и бренд-бук сейчас. В PPTX ГОСТ тип Б не встраивается и заменяется Arial.</p>
+</section>
+
+<section class="spec" style="--f:'Golos'">
+  <div class="head"><h2>Golos Text</h2><p class="meta">Paratype, 2022 · OFL 1.1</p></div>
+  <div class="card" style="font-family:'Golos'">
+    <p class="tech" style="font-family:'Golos'">КОР-26-084 · Совет директоров · 24.11.2026</p>
+    <h3>Где ИИ окупится на буровой платформе – и где нет</h3>
+    <p class="lead">Контекст. Оценка. Решение.</p>
+    <p class="body">Изучили договор, регламенты и образцы документов по девяти процессам. Для проектирования необходимы шаблоны, реальные комплекты и правила проверки. Допуск к пилоту – не допуск к промышленной эксплуатации.</p>
+    <div class="nums"><div><b>17,8</b><span>млн. руб. за сезон</span></div><div><b>в 6,3</b><span>раза дешевле поддержка</span></div><div><b>+14,5 %</b><span>скорости во льдах</span></div></div>
+    <table><tr><th>Вариант</th><th>Стоимость за 3 года</th><th>Срок</th></tr><tr><td>Гибрид с категориями данных</td><td class="r">13–21 млн. руб.</td><td>Дни – 5 мес.</td></tr><tr><td>ИНН 503108777881 · № 1355615</td><td class="r">0123456789</td><td>4–7 мес.</td></tr></table>
+  </div>
+  <p class="note">Создан для Госуслуг: спокойный, хорошо читается в мелком кегле и таблицах. Самый «государственно-инженерный» из трёх.</p>
+</section>
+
+<section class="spec" style="--f:'Onest'">
+  <div class="head"><h2>Onest</h2><p class="meta">Dmitri Voloshin, 2022 · OFL 1.1</p></div>
+  <div class="card" style="font-family:'Onest'">
+    <p class="tech" style="font-family:'Onest'">КОР-26-084 · Совет директоров · 24.11.2026</p>
+    <h3>Где ИИ окупится на буровой платформе – и где нет</h3>
+    <p class="lead">Контекст. Оценка. Решение.</p>
+    <p class="body">Изучили договор, регламенты и образцы документов по девяти процессам. Для проектирования необходимы шаблоны, реальные комплекты и правила проверки. Допуск к пилоту – не допуск к промышленной эксплуатации.</p>
+    <div class="nums"><div><b>17,8</b><span>млн. руб. за сезон</span></div><div><b>в 6,3</b><span>раза дешевле поддержка</span></div><div><b>+14,5 %</b><span>скорости во льдах</span></div></div>
+    <table><tr><th>Вариант</th><th>Стоимость за 3 года</th><th>Срок</th></tr><tr><td>Гибрид с категориями данных</td><td class="r">13–21 млн. руб.</td><td>Дни – 5 мес.</td></tr><tr><td>ИНН 503108777881 · № 1355615</td><td class="r">0123456789</td><td>4–7 мес.</td></tr></table>
+  </div>
+  <p class="note">Геометричнее и современнее, крупные заголовки выглядят плотно. Мягче в цифрах, чем Plex.</p>
+</section>
+
+<section class="spec" style="--f:'Plex'">
+  <div class="head"><h2>IBM Plex Sans</h2><p class="meta">IBM, 2017 · OFL 1.1</p></div>
+  <div class="card" style="font-family:'Plex'">
+    <p class="tech" style="font-family:'Plex'">КОР-26-084 · Совет директоров · 24.11.2026</p>
+    <h3>Где ИИ окупится на буровой платформе – и где нет</h3>
+    <p class="lead">Контекст. Оценка. Решение.</p>
+    <p class="body">Изучили договор, регламенты и образцы документов по девяти процессам. Для проектирования необходимы шаблоны, реальные комплекты и правила проверки. Допуск к пилоту – не допуск к промышленной эксплуатации.</p>
+    <div class="nums"><div><b>17,8</b><span>млн. руб. за сезон</span></div><div><b>в 6,3</b><span>раза дешевле поддержка</span></div><div><b>+14,5 %</b><span>скорости во льдах</span></div></div>
+    <table><tr><th>Вариант</th><th>Стоимость за 3 года</th><th>Срок</th></tr><tr><td>Гибрид с категориями данных</td><td class="r">13–21 млн. руб.</td><td>Дни – 5 мес.</td></tr><tr><td>ИНН 503108777881 · № 1355615</td><td class="r">0123456789</td><td>4–7 мес.</td></tr></table>
+  </div>
+  <p class="note">Самый технический характер: строгие цифры, отчётливые формы. Есть моноширинный Plex Mono для шифров и кодов.</p>
+</section>
+</div></body></html>
