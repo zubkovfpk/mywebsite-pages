@@ -1,19 +1,30 @@
 ﻿/* ============================================================
    Сергей Зубков – Fractional CAIO · Концепция B «Экспертный кабинет»
    Редакционная типографика, «бумажная» палитра, hairline-линии.
-   Шрифты – системные стеки: без внешних зависимостей (RU-доступность),
-   финальные шрифты (self-hosted woff2) подключаются на этапе продакшена.
+   Шрифты – self-hosted woff2 (OFL, лицензии в assets/fonts/): KOR GOST B (сборка
+   OpenGost Type B) – служебные метки; Open Sans (переменный, wght 400–700) – текст.
    ============================================================ */
 
 @font-face {
-  font-family: 'GOST B';
-  src: url('../fonts/gost-type-b.ttf') format('truetype');
+  font-family: 'KOR GOST B';
+  src: url('../fonts/KORGOSTB-Regular.woff2') format('woff2');
   font-weight: 400;
+  font-style: normal;
   font-display: swap;
 }
 
+/* size-adjust 94 % – высота строчных как у Segoe UI (прежний системный шрифт) */
+@font-face {
+  font-family: 'Open Sans';
+  src: url('../fonts/OpenSans-VF.woff2') format('woff2');
+  font-weight: 400 700;
+  font-style: normal;
+  font-display: swap;
+  size-adjust: 94%;
+}
+
 :root {
-  --gost: 'GOST B', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif;
+  --gost: 'KOR GOST B', 'Open Sans', Arial, sans-serif;
   --paper: #FAF7F2;
   --paper-deep: #F1ECE2;
   --ink: #1C1B18;
@@ -28,8 +39,8 @@
   --zone-red: #B3402E;
   --zone-steel: #5B7183;
 
-  --serif: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif;
-  --sans: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif;
+  --serif: 'Open Sans', Arial, sans-serif;
+  --sans: 'Open Sans', Arial, sans-serif;
 
   --container: 1140px;
   --container-narrow: 760px;
