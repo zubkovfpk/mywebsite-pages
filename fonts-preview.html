@@ -34,6 +34,15 @@ h1{font-size:40px;margin:12px 0 8px}
 .card td{border-bottom:1px solid var(--line);padding:10px 8px}.r{text-align:right}
 .note{color:var(--soft);font-size:15px;line-height:1.5;margin:12px 0 0}
 @media(max-width:700px){.card table{font-size:13px}.card td,.card th{padding:8px 4px}.card td:nth-child(n+2){white-space:nowrap}.card tr:last-child td:first-child{font-size:12px}.card th{font-size:10px;letter-spacing:.04em}.wrap{padding:28px 16px}.card{padding:20px}.card h3{font-size:28px}.nums{grid-template-columns:1fr}.nums b{font-size:32px}.cmp{font-size:13px}}
+
+.g{font-family:'GOST B',Arial,sans-serif}.s{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI','Helvetica Neue',Arial,sans-serif}
+.now .hl-g{background:#DCEBE3;box-shadow:0 0 0 3px #DCEBE3}.now .hl-s{background:#F3E3C7;box-shadow:0 0 0 3px #F3E3C7}
+.legend{font-size:14px;color:var(--soft);line-height:2.1;margin:14px 0 0}.legend span{padding:2px 8px;margin-right:4px;color:var(--ink);font-weight:700}.legend span.hl-g{background:#DCEBE3}.legend span.hl-s{background:#F3E3C7;margin-left:14px}
+.now h3{font-weight:700}.btns{margin:0 0 24px}.btn{display:inline-block;background:var(--acc);color:#fff!important;text-transform:uppercase;letter-spacing:.1em;padding:12px 22px;font-size:14px}
+.now .btn.hl-g{background:var(--acc);outline:4px solid #DCEBE3;outline-offset:2px;box-shadow:none}.now .tech{display:table}
+.gn b{font-weight:400;letter-spacing:.18em;color:var(--ink)!important;font-size:40px;display:inline-block}.gn b small{font-size:16px;letter-spacing:.1em}
+.gn i{display:block;font-style:normal;letter-spacing:.2em;font-size:15px;margin:8px 0 4px;color:var(--ink)}.gn span{display:inline;font-size:14px}
+.gn div>*{margin-right:auto}.gn div{display:flex;flex-direction:column;align-items:flex-start;gap:4px}
 </style></head><body><div class="wrap">
 <p class="top">КОР.ББ.01 · Открытый вопрос 3 · DEV</p>
 <h1>Фирменная гарнитура: три кандидата</h1>
@@ -44,17 +53,19 @@ h1{font-size:40px;margin:12px 0 8px}
 <tr><td>Onest</td><td>SIL OFL 1.1</td><td>Да</td><td>Да</td><td>Да</td><td>100–900</td></tr>
 <tr><td>IBM Plex Sans</td><td>SIL OFL 1.1</td><td>Да</td><td>Да</td><td>Да</td><td>100–700, есть Mono и Serif той же семьи</td></tr></table></div>
 
-<section class="spec" style="--f:Arial, sans-serif">
-  <div class="head"><h2>Сейчас: ГОСТ тип Б + Arial</h2><p class="meta">служебные строки – ГОСТ, текст – Arial</p></div>
-  <div class="card" style="font-family:Arial, sans-serif">
-    <p class="tech" style="font-family:'GOST B'">КОР-26-084 · Совет директоров · 24.11.2026</p>
-    <h3>Где ИИ окупится на буровой платформе – и где нет</h3>
-    <p class="lead">Контекст. Оценка. Решение.</p>
-    <p class="body">Изучили договор, регламенты и образцы документов по девяти процессам. Для проектирования необходимы шаблоны, реальные комплекты и правила проверки. Допуск к пилоту – не допуск к промышленной эксплуатации.</p>
-    <div class="nums"><div><b>17,8</b><span>млн. руб. за сезон</span></div><div><b>в 6,3</b><span>раза дешевле поддержка</span></div><div><b>+14,5 %</b><span>скорости во льдах</span></div></div>
-    <table><tr><th>Вариант</th><th>Стоимость за 3 года</th><th>Срок</th></tr><tr><td>Гибрид с категориями данных</td><td class="r">13–21&nbsp;млн. руб.</td><td>Дни&nbsp;– 5&nbsp;мес.</td></tr><tr><td>ИНН&nbsp;503108777881 · №&nbsp;1355615</td><td class="r">0123456789</td><td>4–7 мес.</td></tr></table>
+
+<section class="spec now">
+  <div class="head"><h2>Сейчас: ГОСТ тип Б + системный шрифт</h2><p class="meta">так устроен сайт korbureau.ru</p></div>
+  <p class="legend"><span class="hl-g">ГОСТ тип Б</span> служебные строки, цифры и единицы, кнопки и меню <span class="hl-s">Системный шрифт</span> заголовки, лиды, основной текст: на Windows – Segoe UI, на Mac и iPhone – San Francisco, в PPTX и DOCX – Arial</p>
+  <div class="card">
+    <p class="tech g hl-g">КОР.САЙТ.01 · Главная</p>
+    <h3 class="s hl-s">ИИ окупается не везде. <span style="color:var(--acc)">Покажем, где именно – в вашем контексте.</span></h3>
+    <p class="body s hl-s">По каждому процессу – решение: ИИ, Гибрид, Без ИИ или Отложить, границы его применимости и отдельный статус допуска к пилоту.</p>
+    <p class="btns"><span class="btn g hl-g">Разговор на 45 минут</span></p>
+    <p class="tech g hl-g" style="color:var(--acc)">Экономика решений · из практики основателя и проектных команд</p>
+    <div class="nums gn"><div><b class="g hl-g">17,8</b><i class="g hl-g">млн. руб. за сезон</i><span class="s hl-s">экономия на простое одной буровой</span></div><div><b class="g hl-g"><small>в</small> 6,3</b><i class="g hl-g">раза дешевле</i><span class="s hl-s">эксплуатация и поддержка ГИС</span></div><div><b class="g hl-g"><small>от</small> 5,5</b><i class="g hl-g">млн. руб. в год</i><span class="s hl-s">экономии на инспекциях полей</span></div></div>
   </div>
-  <p class="note">Так выглядит сайт и бренд-бук сейчас. В PPTX ГОСТ тип Б не встраивается и заменяется Arial.</p>
+  <p class="note">В PDF ГОСТ тип Б встраивается, а в PPTX и DOCX нет: на чужом компьютере его заменит Arial, и цифры с меню потеряют характер. Кандидаты ниже показаны так, как будут выглядеть носители, где ГОСТ недоступен – одна гарнитура на всё. На сайте ГОСТ можно оставить для служебных строк и цифр, а кандидатом заменить системный шрифт.</p>
 </section>
 
 <section class="spec" style="--f:'Golos'">
