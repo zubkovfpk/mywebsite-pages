@@ -1663,3 +1663,8 @@ body { line-height: 1.55; }
 .form-status { margin: 0 0 16px; padding: 10px 14px; border: 1px solid var(--accent, #0F5A46); color: var(--accent, #0F5A46); font-size: 14.5px; }
 .contact-static, .contact-static:hover .contact-value { cursor: default; color: inherit; }
 .contact-static .contact-value { user-select: all; }
+.report-appendix{margin-top:24px;border-top:1px solid var(--line);padding-top:16px}
+.report-appendix summary{cursor:pointer;color:var(--accent);width:fit-content}
+.sample-enquiry{border-left:3px solid var(--accent);padding:4px 0 4px 20px;margin-top:28px}
+.sample-enquiry h2{font:600 clamp(19px,2vw,25px)/1.25 var(--sans);margin:0 0 10px}
+.sample-enquiry .btn{margin-top:14px}
