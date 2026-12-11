@@ -80,7 +80,7 @@ body { line-height: 1.55; }
 .chip-red i { border-color: var(--zone-steel); background: none; }
 .chip-grey { color: var(--zone-grey); }
 .chip-grey i { border: 1px dashed var(--zone-grey); background: none; }
-.matrix .chip { background: none; border: 0; padding: 0; color: var(--ink); font: 14px/1.4 var(--sans); text-transform: none; letter-spacing: 0; white-space: normal; }
+.matrix .chip, .method-verdicts .chip { background: none; border: 0; padding: 0; color: var(--ink); font: 14px/1.4 var(--sans); text-transform: none; letter-spacing: 0; white-space: normal; }
 .tick-list li::before { content: ''; display: inline-block; width: .2em; height: .2em; background: var(--accent); }
 .format-price::before, .step-meta::before { content: none; }
 /* Sheets 09/11: prose and rates stay separate from measured duration/effort. */
@@ -402,3 +402,8 @@ body { line-height: 1.55; }
 }
 .contact-req { margin-top: 12px; font-size: 13px; line-height: 1.5; color: var(--ink-soft); }
 .nowrap { white-space: nowrap; }
+.report-appendix{margin-top:24px;border-top:1px solid var(--line);padding-top:16px}
+.report-appendix summary{cursor:pointer;color:var(--accent);width:fit-content}
+.sample-enquiry{border-left:3px solid var(--accent);padding:4px 0 4px 20px;margin-top:28px}
+.sample-enquiry h2{font:600 clamp(19px,2vw,25px)/1.25 var(--sans);margin:0 0 10px}
+.sample-enquiry .btn{margin-top:14px}

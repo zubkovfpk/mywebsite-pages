@@ -43,9 +43,9 @@
   function present(restore) {
     const durable = readCookie();
     const previous = durable ?? entry() ?? readNumber(new URL(location.href).searchParams.get(param));
-    // Pick any of the eight balanced trios on a genuinely new visit; otherwise
+    // Lead with maritime safety, Moscow GIS and agriculture on the first visit;
     // swap all three industries whenever cross-page persistence is available.
-    current = previous === null ? Math.floor(Math.random() * 8) : previous ^ 7;
+    current = previous === null ? 1 : previous ^ 7;
     persistent = writeCookie(current);
     if (!persistent && previous !== null) {
       // Each ring contains four trios differing from each other in two slots.
